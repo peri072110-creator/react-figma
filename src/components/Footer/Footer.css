@@ -1,0 +1,55 @@
+#footer {
+  .hr {
+    background: #ffffff26;
+    width: 100%;
+    height: 1px;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 60px 0;
+
+    .footer-text {
+      width: 255px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      .antools-icon {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 20px;
+
+        p {
+          color: white;
+          font-size: 22px;
+          font-weight: 600;
+        }
+      }
+      h5 {
+        color: #ffffffe5;
+        font-size: 16px;
+      }
+      p {
+        color: #ffffff8c;
+        font-size: 14px;
+        line-height: 25px;
+        letter-spacing: 0.5px;
+      }
+    }
+    .contact-text {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      h5 {
+        color: #ffffffe5;
+        font-size: 20px;
+      }
+      p {
+        color: #ffffff8c;
+        font-size: 16px;
+      }
+    }
+  }
+}

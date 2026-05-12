@@ -1,0 +1,40 @@
+#ronald {
+  
+  .ronald {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 250px;
+    img {
+      width: 48px;
+    }
+    .center {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 60px;
+      img {
+        width: 400px;
+      }
+      .ronald-text {
+        background-image: url("/“.png");
+        background-repeat: no-repeat;
+        background-size: 20%;
+        padding: 30px 0 0 30px;
+      
+        width: 393px;
+
+        p {
+        
+          font-size: 14px;
+          color: #ffffffc7;
+          line-height: 30px;
+         
+        }
+      }
+    }
+  }
+    .ron{
+     margin: 8% 45% 0 45%;
+    }
+}

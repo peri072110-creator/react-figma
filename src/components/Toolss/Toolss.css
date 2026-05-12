@@ -1,0 +1,104 @@
+#tools {
+  .tools {
+    .tools-text {
+      margin: 0 33%;
+      text-align: center;
+      width: 494px;
+      h2 {
+        color: #ffffffe5;
+        font-size: 58px;
+        font-weight: 500;
+      }
+      p {
+        color: #ffffff8c;
+        font-size: 23px;
+      }
+    }
+
+    .tools-card {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 60px;
+      margin: 100px 0;
+      .figma-card {
+        width: 400px;
+        height: 290px;
+        transition: 2s;
+        border-radius: 20px;
+        padding: 20px;
+
+        .card-icon {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          width: 175px;
+          img {
+            width: 64px;
+          }
+          p {
+            font-size: 26px;
+            color: #ffffffe5;
+            margin: 0;
+          }
+          a {
+            color: #ffa5378c;
+            font-size: 18px;
+          }
+        }
+        p {
+          color: #ffffff8c;
+          font-size: 19px;
+          margin: 24px 0;
+        }
+        .visit {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          width: 320px;
+          .vis-img {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+          }
+          button {
+            color: #ffffff8c;
+            background: #ff6e3000;
+
+            padding: 15px 45px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: 600;
+            transition: 0.5s;
+          }
+          button:hover {
+            background: #ff6e30;
+          }
+        }
+      }
+      .figma-card:hover {
+        background-image: url("/Rectangle 5.png");
+        /* background: #343f48; */
+        width: 410px;
+        height: 300px;
+      }
+    }
+
+    .tools-btn {
+      margin: 0 43%;
+      text-align: center;
+      width: 180px;
+      height: 64px;
+      background: none;
+      border: 1px solid #FFFFFF1A;
+      border-radius: 5px;
+      color: #FF6E30;
+      transition: 0.5s;
+    }
+    .tools-btn:hover{
+        color: white;
+        background: #FF6E30;
+    }
+  }
+}
